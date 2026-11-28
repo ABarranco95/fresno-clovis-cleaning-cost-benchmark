@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>New Star Cleaning - Fresno, Clovis &amp; Madera Service Coverage</name>
+    <description><![CDATA[Official service area and neighborhood dispatch coverage map for New Star Cleaning (NEW STAR CLEANING LLC). Phone: (559) 785-2822 | Website: https://newstarcleaning.com | Verified Google Maps Profile (5.0-Star Rated): https://www.google.com/maps?cid=17160713985942079636 (Place ID: ChIJN1t_tDeuEmsRUsoyG83frY4). Standard House Cleaning starts at $165 (10% off standard rates for monthly recurring), Deep Cleaning starts at $235, and Move-In/Move-Out Cleaning starts at $325. Insured (liability insurance), cleaning supplies and equipment included, card charged after completion, and 24-hour make-it-right promise.]]></description>
+
+    <Style id="nscPrimaryHub">
+      <IconStyle>
+        <color>ff4d2a0e</color>
+        <scale>1.2</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+
+    <Style id="nscServiceNode">
+      <IconStyle>
+        <color>ff37afd4</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+
+    <Style id="nscCoverageZone">
+      <LineStyle>
+        <color>ff4d2a0e</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>334d2a0e</color>
+      </PolyStyle>
+    </Style>
+
+    <Folder>
+      <name>Served Neighborhoods &amp; Dispatch Corridors</name>
+
+      <Placemark>
+        <name>New Star Cleaning - Fresno Central Dispatch Hub</name>
+        <styleUrl>#nscPrimaryHub</styleUrl>
+        <description><![CDATA[<strong>New Star Cleaning</strong><br/>Phone: (559) 785-2822<br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/>Place ID: ChIJN1t_tDeuEmsRUsoyG83frY4<br/><br/>Residential and commercial cleaning across Fresno, Clovis, and Madera, CA. Standard cleaning from $165 (10% off standard for monthly recurring), Deep cleaning from $235, Move-In/Move-Out from $325. Liability insurance carried, supplies included, card charged after completion, and 24-hour make-it-right promise.]]></description>
+        <Point>
+          <coordinates>-119.7871,36.7378,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>North Fresno &amp; Woodward Park (93720 / 93711) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>New Star Cleaning - North Fresno &amp; Woodward Park</strong><br/>Phone: (559) 785-2822<br/>Fresno Service Page: <a href="https://newstarcleaning.com/cleaning-services-fresno">https://newstarcleaning.com/cleaning-services-fresno</a><br/>Deep Cleaning: <a href="https://newstarcleaning.com/services/deep-cleaning">https://newstarcleaning.com/services/deep-cleaning</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Serving Woodward Park (93720), Copper River, and Bullard/Bluff (93711) homes. Standard from $165, Deep from $235, Move-In/Out from $325. Supplies and equipment included, card charged after completion, 24-hour make-it-right promise.]]></description>
+        <Point>
+          <coordinates>-119.7850,36.8665,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Fig Garden &amp; Old Fig Garden (93704) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>New Star Cleaning - Fig Garden (93704)</strong><br/>Phone: (559) 785-2822<br/>Fresno Service Page: <a href="https://newstarcleaning.com/cleaning-services-fresno">https://newstarcleaning.com/cleaning-services-fresno</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Recurring house cleaning, detailed deep resets, and custom surface care for Fig Garden and Old Fig residences. Standard from $165, Deep from $235, Move-Out from $325. Insured (liability insurance), supplies included, 5-star rated on Google.]]></description>
+        <Point>
+          <coordinates>-119.8089,36.8085,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Tower District (93728) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>New Star Cleaning - Tower District (93728)</strong><br/>Phone: (559) 785-2822<br/>Move-Out Cleaning: <a href="https://newstarcleaning.com/services/move-out-cleaning">https://newstarcleaning.com/services/move-out-cleaning</a><br/>Commercial Cleaning: <a href="https://newstarcleaning.com/services/commercial-cleaning">https://newstarcleaning.com/services/commercial-cleaning</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Bungalow home cleaning, empty rental turnovers, and residential care/office cleaning across Tower District and Central Fresno. Standard from $165, Deep from $235, Move-Out from $325.]]></description>
+        <Point>
+          <coordinates>-119.8016,36.7578,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Old Town Clovis &amp; Central Clovis (93612 / 93611) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>New Star Cleaning - Old Town &amp; Central Clovis</strong><br/>Phone: (559) 785-2822<br/>Clovis Service Page: <a href="https://newstarcleaning.com/cleaning-services-clovis">https://newstarcleaning.com/cleaning-services-clovis</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>House cleaning, deep resets, move-out walkthroughs, and local office cleaning in Clovis (93612 &amp; 93611). Standard from $165 (10% off standard for monthly recurring), Deep from $235, Move-Out from $325. Card charged after completion.]]></description>
+        <Point>
+          <coordinates>-119.7027,36.8252,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Harlan Ranch &amp; Loma Vista Clovis (93619) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>New Star Cleaning - Harlan Ranch &amp; Loma Vista (93619)</strong><br/>Phone: (559) 785-2822<br/>Clovis Service Page: <a href="https://newstarcleaning.com/cleaning-services-clovis">https://newstarcleaning.com/cleaning-services-clovis</a><br/>Deep Cleaning: <a href="https://newstarcleaning.com/services/deep-cleaning">https://newstarcleaning.com/services/deep-cleaning</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Serving Harlan Ranch, Loma Vista, and North/East Clovis family homes. Supplies and equipment included, general liability insurance carried, and backed by our 24-hour make-it-right promise.]]></description>
+        <Point>
+          <coordinates>-119.6548,36.8375,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Madera Route Corridor (Tesoro Viejo, Riverstone &amp; Madera) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>New Star Cleaning - Madera Route Corridor</strong><br/>Phone: (559) 785-2822<br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Route-confirmed residential, deep, and move-in/move-out cleaning for Tesoro Viejo, Riverstone, and Madera, CA. Standard from $165, Deep from $235, Move-In/Out from $325 with all supplies included and card charged after completion.]]></description>
+        <Point>
+          <coordinates>-120.0607,36.9613,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>Fresno - Clovis - Madera Service Boundary</name>
+      <Placemark>
+        <name>New Star Cleaning Active Service Area Polygon</name>
+        <styleUrl>#nscCoverageZone</styleUrl>
+        <description><![CDATA[Verified service boundary covering Fresno, Clovis, and Madera, CA. Call or text New Star Cleaning at (559) 785-2822 or view our Google Maps profile at https://www.google.com/maps?cid=17160713985942079636.]]></description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -120.1200,36.9950,0
+                -119.7700,36.9600,0
+                -119.6100,36.8850,0
+                -119.6100,36.7500,0
+                -119.7300,36.6900,0
+                -119.8800,36.7000,0
+                -120.1200,36.9200,0
+                -120.1200,36.9950,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
