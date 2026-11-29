@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abarranco95.github.io/fresno-clovis-cleaning-cost-benchmark/sitemap.xml
