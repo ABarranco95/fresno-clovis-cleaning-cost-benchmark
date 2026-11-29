@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>New Star Cleaning - Fresno, Clovis &amp; Madera Service Coverage</name>
-    <description><![CDATA[Official service area and neighborhood dispatch coverage map for New Star Cleaning (NEW STAR CLEANING LLC). Phone: (559) 785-2822 | Website: https://newstarcleaning.com | Verified Google Maps Profile (5.0-Star Rated): https://www.google.com/maps?cid=17160713985942079636 (Place ID: ChIJN1t_tDeuEmsRUsoyG83frY4). Standard House Cleaning starts at $165 (10% off standard rates for monthly recurring), Deep Cleaning starts at $235, and Move-In/Move-Out Cleaning starts at $325. Insured (liability insurance), cleaning supplies and equipment included, card charged after completion, and 24-hour make-it-right promise.]]></description>
+    <name>New Star Cleaning - 12-Zone Fresno, Clovis &amp; Madera Corridor Coverage (2026)</name>
+    <description><![CDATA[Official 12-zone neighborhood dispatch map and corridor geometry for New Star Cleaning (NEW STAR CLEANING LLC). Phone / SMS: (559) 785-2822 | Website: https://newstarcleaning.com | Verified Google Maps Profile (5.0-Star Rated, 34 Reviews): https://www.google.com/maps?cid=17160713985942079636 (Place ID: ChIJN1t_tDeuEmsRUsoyG83frY4). Residential flat-rate floors: Standard House Cleaning from $165 (20% weekly, 15% bi-weekly, 10% monthly recurring savings starting Visit #2), Deep Cleaning from $235, and Empty-Home Move-In/Move-Out Cleaning from $325. Active general liability insurance, all cleaning supplies and commercial vacuums included, card charged only after completion, and 24-hour make-it-right promise on agreed scope.]]></description>
 
     <Style id="nscPrimaryHub">
       <IconStyle>
         <color>ff4d2a0e</color>
-        <scale>1.2</scale>
+        <scale>1.25</scale>
         <Icon>
           <href>https://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href>
         </Icon>
@@ -24,6 +24,13 @@
       </IconStyle>
     </Style>
 
+    <Style id="nscCorridorLine">
+      <LineStyle>
+        <color>cc1d9bf0</color>
+        <width>3</width>
+      </LineStyle>
+    </Style>
+
     <Style id="nscCoverageZone">
       <LineStyle>
         <color>ff4d2a0e</color>
@@ -35,90 +42,228 @@
     </Style>
 
     <Folder>
-      <name>Served Neighborhoods &amp; Dispatch Corridors</name>
-
+      <name>Central Dispatch Hub</name>
       <Placemark>
-        <name>New Star Cleaning - Fresno Central Dispatch Hub</name>
+        <name>New Star Cleaning - Fresno, Clovis &amp; Madera Central Dispatch Hub</name>
         <styleUrl>#nscPrimaryHub</styleUrl>
-        <description><![CDATA[<strong>New Star Cleaning</strong><br/>Phone: (559) 785-2822<br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/>Place ID: ChIJN1t_tDeuEmsRUsoyG83frY4<br/><br/>Residential and commercial cleaning across Fresno, Clovis, and Madera, CA. Standard cleaning from $165 (10% off standard for monthly recurring), Deep cleaning from $235, Move-In/Move-Out from $325. Liability insurance carried, supplies included, card charged after completion, and 24-hour make-it-right promise.]]></description>
+        <description><![CDATA[<strong>New Star Cleaning (NEW STAR CLEANING LLC)</strong><br/>Phone / SMS: (559) 785-2822<br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Instant Quote: <a href="https://newstarcleaning.com/book-now">https://newstarcleaning.com/book-now</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/>Place ID: ChIJN1t_tDeuEmsRUsoyG83frY4<br/><br/>Flat-rate residential and commercial cleaning across Fresno, Clovis, and Madera, CA. Standard from $165, Deep from $235, Empty Move-In/Move-Out from $325. General liability insurance carried, supplies included, card charged after completion.]]></description>
         <Point>
           <coordinates>-119.7871,36.7378,0</coordinates>
         </Point>
       </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>12 Active Micro-Zones (Fresno, Clovis &amp; Madera Hwy 41 North Corridor)</name>
 
       <Placemark>
-        <name>North Fresno &amp; Woodward Park (93720 / 93711) - New Star Cleaning</name>
+        <name>Zone 1: Woodward Park &amp; Friant Corridor (93720) - New Star Cleaning</name>
         <styleUrl>#nscServiceNode</styleUrl>
-        <description><![CDATA[<strong>New Star Cleaning - North Fresno &amp; Woodward Park</strong><br/>Phone: (559) 785-2822<br/>Fresno Service Page: <a href="https://newstarcleaning.com/cleaning-services-fresno">https://newstarcleaning.com/cleaning-services-fresno</a><br/>Deep Cleaning: <a href="https://newstarcleaning.com/services/deep-cleaning">https://newstarcleaning.com/services/deep-cleaning</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Serving Woodward Park (93720), Copper River, and Bullard/Bluff (93711) homes. Standard from $165, Deep from $235, Move-In/Out from $325. Supplies and equipment included, card charged after completion, 24-hour make-it-right promise.]]></description>
+        <description><![CDATA[<strong>Woodward Park, Champlain &amp; Perrin (Fresno 93720)</strong><br/>Phone: (559) 785-2822<br/>Woodward Park Hub: <a href="https://newstarcleaning.com/cleaning-services-woodward-park">https://newstarcleaning.com/cleaning-services-woodward-park</a><br/>Deep Cleaning: <a href="https://newstarcleaning.com/deep-cleaning-woodward-park">https://newstarcleaning.com/deep-cleaning-woodward-park</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Serving single-family executive homes around Woodward Park, Audubon, Champlain, and Perrin in 93720. Standard from $165, Deep from $235, Move-In/Out from $325.]]></description>
         <Point>
           <coordinates>-119.7850,36.8665,0</coordinates>
         </Point>
       </Placemark>
 
       <Placemark>
-        <name>Fig Garden &amp; Old Fig Garden (93704) - New Star Cleaning</name>
+        <name>Zone 2: Copper River, Alicante &amp; Fort Washington (93730 / 93720) - New Star Cleaning</name>
         <styleUrl>#nscServiceNode</styleUrl>
-        <description><![CDATA[<strong>New Star Cleaning - Fig Garden (93704)</strong><br/>Phone: (559) 785-2822<br/>Fresno Service Page: <a href="https://newstarcleaning.com/cleaning-services-fresno">https://newstarcleaning.com/cleaning-services-fresno</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Recurring house cleaning, detailed deep resets, and custom surface care for Fig Garden and Old Fig residences. Standard from $165, Deep from $235, Move-Out from $325. Insured (liability insurance), supplies included, 5-star rated on Google.]]></description>
+        <description><![CDATA[<strong>Copper River Ranch, Alicante &amp; Fort Washington Estates (Fresno 93730 &amp; 93720)</strong><br/>Phone: (559) 785-2822<br/>Estate Service Hub: <a href="https://newstarcleaning.com/cleaning-services-woodward-park">https://newstarcleaning.com/cleaning-services-woodward-park</a><br/>Benchmark Study: <a href="https://abarranco95.github.io/fresno-clovis-cleaning-cost-benchmark/copper-river-fort-washington-fresno-cleaning.html">Copper River &amp; Fort Washington Rate Benchmark</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Stone-safe, hardwood-safe residential upkeep, hard-water glass descaling, and multi-cleaner deep resets across gated Copper River, Alicante, and Fort Washington Country Club estates. Standard from $165, Deep from $235, Move-Out from $325.]]></description>
+        <Point>
+          <coordinates>-119.7542,36.8940,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Zone 3: Bullard, Van Ness Extension &amp; Palm Bluffs (93711) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>Bullard, San Joaquin River Bluffs, Van Ness Ext &amp; Palm Bluffs (Fresno 93711)</strong><br/>Phone: (559) 785-2822<br/>North Fresno Hub: <a href="https://newstarcleaning.com/cleaning-services-north-fresno">https://newstarcleaning.com/cleaning-services-north-fresno</a><br/>Commercial Suites: <a href="https://newstarcleaning.com/services/commercial-cleaning">https://newstarcleaning.com/services/commercial-cleaning</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Custom bluff estates, Fig Garden Loop residences, and Herndon/Palm Bluffs medical and professional office suites in 93711. Standard from $165, Deep from $235, Move-Out from $325.]]></description>
+        <Point>
+          <coordinates>-119.8260,36.8380,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Zone 4: Old Fig Garden &amp; Shaw-Van Ness Corridor (93704) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>Old Fig Garden (Fresno 93704)</strong><br/>Phone: (559) 785-2822<br/>Fig Garden Hub: <a href="https://newstarcleaning.com/cleaning-services-fig-garden">https://newstarcleaning.com/cleaning-services-fig-garden</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Careful hardwood mopping, vintage tile care, wide-baseboard hand-wiping, and recurring house cleaning across Old Fig Garden (93704). Standard from $165, Deep from $235, Move-Out from $325.]]></description>
         <Point>
           <coordinates>-119.8089,36.8085,0</coordinates>
         </Point>
       </Placemark>
 
       <Placemark>
-        <name>Tower District (93728) - New Star Cleaning</name>
+        <name>Zone 5: Tower District &amp; Historic Central Fresno (93728) - New Star Cleaning</name>
         <styleUrl>#nscServiceNode</styleUrl>
-        <description><![CDATA[<strong>New Star Cleaning - Tower District (93728)</strong><br/>Phone: (559) 785-2822<br/>Move-Out Cleaning: <a href="https://newstarcleaning.com/services/move-out-cleaning">https://newstarcleaning.com/services/move-out-cleaning</a><br/>Commercial Cleaning: <a href="https://newstarcleaning.com/services/commercial-cleaning">https://newstarcleaning.com/services/commercial-cleaning</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Bungalow home cleaning, empty rental turnovers, and residential care/office cleaning across Tower District and Central Fresno. Standard from $165, Deep from $235, Move-Out from $325.]]></description>
+        <description><![CDATA[<strong>Tower District (Fresno 93728)</strong><br/>Phone: (559) 785-2822<br/>Tower District Hub: <a href="https://newstarcleaning.com/cleaning-services-tower-district">https://newstarcleaning.com/cleaning-services-tower-district</a><br/>Move-Out Cleaning: <a href="https://newstarcleaning.com/move-out-cleaning-tower-district">https://newstarcleaning.com/move-out-cleaning-tower-district</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Craftsman bungalow upkeep, empty duplex and apartment lease-end turnovers, and residential care/office cleaning across 93728. Standard from $165, Deep from $235, Move-Out from $325.]]></description>
         <Point>
           <coordinates>-119.8016,36.7578,0</coordinates>
         </Point>
       </Placemark>
 
       <Placemark>
-        <name>Old Town Clovis &amp; Central Clovis (93612 / 93611) - New Star Cleaning</name>
+        <name>Zone 6: Sunnyside &amp; Sunnyside Country Club (93727) - New Star Cleaning</name>
         <styleUrl>#nscServiceNode</styleUrl>
-        <description><![CDATA[<strong>New Star Cleaning - Old Town &amp; Central Clovis</strong><br/>Phone: (559) 785-2822<br/>Clovis Service Page: <a href="https://newstarcleaning.com/cleaning-services-clovis">https://newstarcleaning.com/cleaning-services-clovis</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>House cleaning, deep resets, move-out walkthroughs, and local office cleaning in Clovis (93612 &amp; 93611). Standard from $165 (10% off standard for monthly recurring), Deep from $235, Move-Out from $325. Card charged after completion.]]></description>
+        <description><![CDATA[<strong>Sunnyside, Sunnyside Country Club &amp; Southeast Fresno (93727)</strong><br/>Phone: (559) 785-2822<br/>Fresno Hub: <a href="https://newstarcleaning.com/cleaning-services-fresno">https://newstarcleaning.com/cleaning-services-fresno</a><br/>Corridor Benchmark: <a href="https://abarranco95.github.io/fresno-clovis-cleaning-cost-benchmark/sunnyside-tarpey-village-fresno-clovis-cleaning.html">Sunnyside &amp; Tarpey Village Benchmark</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Custom golf-course ranch estates around Butler and Clovis Ave plus newer master-planned family homes across 93727. Standard from $165, Deep from $235, Move-Out from $325.]]></description>
+        <Point>
+          <coordinates>-119.6915,36.7362,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Zone 7: Old Town Clovis &amp; Tarpey Village (93612) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>Old Town Clovis, Shaw Corridor &amp; Tarpey Village (Clovis 93612)</strong><br/>Phone: (559) 785-2822<br/>Clovis Hub: <a href="https://newstarcleaning.com/cleaning-services-clovis">https://newstarcleaning.com/cleaning-services-clovis</a><br/>Border Benchmark: <a href="https://abarranco95.github.io/fresno-clovis-cleaning-cost-benchmark/sunnyside-tarpey-village-fresno-clovis-cleaning.html">Sunnyside &amp; Tarpey Village Benchmark</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Large-lot ranch homes in Tarpey Village, Old Town Clovis residences, townhome turnovers, and Shaw/Clovis commercial suites in 93612. Standard from $165, Deep from $235, Move-Out from $325.]]></description>
         <Point>
           <coordinates>-119.7027,36.8252,0</coordinates>
         </Point>
       </Placemark>
 
       <Placemark>
-        <name>Harlan Ranch &amp; Loma Vista Clovis (93619) - New Star Cleaning</name>
+        <name>Zone 8: Clovis North &amp; Willow-Shepherd Corridor (93611) - New Star Cleaning</name>
         <styleUrl>#nscServiceNode</styleUrl>
-        <description><![CDATA[<strong>New Star Cleaning - Harlan Ranch &amp; Loma Vista (93619)</strong><br/>Phone: (559) 785-2822<br/>Clovis Service Page: <a href="https://newstarcleaning.com/cleaning-services-clovis">https://newstarcleaning.com/cleaning-services-clovis</a><br/>Deep Cleaning: <a href="https://newstarcleaning.com/services/deep-cleaning">https://newstarcleaning.com/services/deep-cleaning</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Serving Harlan Ranch, Loma Vista, and North/East Clovis family homes. Supplies and equipment included, general liability insurance carried, and backed by our 24-hour make-it-right promise.]]></description>
+        <description><![CDATA[<strong>Clovis North, Nees &amp; Willow-Shepherd Corridor (Clovis 93611)</strong><br/>Phone: (559) 785-2822<br/>Clovis Hub: <a href="https://newstarcleaning.com/cleaning-services-clovis">https://newstarcleaning.com/cleaning-services-clovis</a><br/>Deep Cleaning Clovis: <a href="https://newstarcleaning.com/deep-cleaning-clovis">https://newstarcleaning.com/deep-cleaning-clovis</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Recurring family home maintenance, hard-water shower descaling, and deep resets across Clovis North and Central Clovis (93611). Standard from $165, Deep from $235, Move-Out from $325.]]></description>
         <Point>
-          <coordinates>-119.6548,36.8375,0</coordinates>
+          <coordinates>-119.7180,36.8665,0</coordinates>
         </Point>
       </Placemark>
 
       <Placemark>
-        <name>Madera Route Corridor (Tesoro Viejo, Riverstone &amp; Madera) - New Star Cleaning</name>
+        <name>Zone 9: Harlan Ranch, Loma Vista, Heritage Grove &amp; Quail Lake (93619) - New Star Cleaning</name>
         <styleUrl>#nscServiceNode</styleUrl>
-        <description><![CDATA[<strong>New Star Cleaning - Madera Route Corridor</strong><br/>Phone: (559) 785-2822<br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Route-confirmed residential, deep, and move-in/move-out cleaning for Tesoro Viejo, Riverstone, and Madera, CA. Standard from $165, Deep from $235, Move-In/Out from $325 with all supplies included and card charged after completion.]]></description>
+        <description><![CDATA[<strong>Harlan Ranch, Loma Vista, Heritage Grove &amp; Quail Lake (East Clovis 93619)</strong><br/>Phone: (559) 785-2822<br/>Clovis Hub: <a href="https://newstarcleaning.com/cleaning-services-clovis">https://newstarcleaning.com/cleaning-services-clovis</a><br/>East Clovis Benchmark: <a href="https://abarranco95.github.io/fresno-clovis-cleaning-cost-benchmark/harlan-ranch-loma-vista-quail-lake-clovis-cleaning.html">Harlan Ranch, Loma Vista &amp; Quail Lake Benchmark</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>New-build dust resets, two-story LVP floor care, and gated Quail Lake estate cleaning across 93619 along Shepherd, Hwy 168, and Shaw. Standard from $165, Deep from $235, Move-Out from $325.]]></description>
         <Point>
-          <coordinates>-120.0607,36.9613,0</coordinates>
+          <coordinates>-119.6260,36.8515,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Zone 10: Tesoro Viejo Master-Planned Community (Madera 93636) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>Tesoro Viejo - Hillside Village, Town Center &amp; Hwy 41 North (Madera 93636)</strong><br/>Phone: (559) 785-2822<br/>Madera Hub: <a href="https://newstarcleaning.com/cleaning-services-madera">https://newstarcleaning.com/cleaning-services-madera</a><br/>93636 Benchmark: <a href="https://abarranco95.github.io/fresno-clovis-cleaning-cost-benchmark/tesoro-viejo-riverstone-madera-ranchos-cleaning.html">Tesoro Viejo, Riverstone &amp; Madera Ranchos Benchmark</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Direct Hwy 41 North route coverage just across the San Joaquin River for Tesoro Viejo family homes. Standard from $165, Deep from $235, Move-In/Move-Out from $325.]]></description>
+        <Point>
+          <coordinates>-119.7595,36.9680,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Zone 11: Riverstone Master-Planned Community (Madera 93636) - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>Riverstone - Lodge District, Park District &amp; Hwy 41 / Ave 12 (Madera 93636)</strong><br/>Phone: (559) 785-2822<br/>Madera Hub: <a href="https://newstarcleaning.com/cleaning-services-madera">https://newstarcleaning.com/cleaning-services-madera</a><br/>Deep Cleaning Madera: <a href="https://newstarcleaning.com/deep-cleaning-madera">https://newstarcleaning.com/deep-cleaning-madera</a><br/>93636 Benchmark: <a href="https://abarranco95.github.io/fresno-clovis-cleaning-cost-benchmark/tesoro-viejo-riverstone-madera-ranchos-cleaning.html">Tesoro Viejo, Riverstone &amp; Madera Ranchos Benchmark</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Post-builder move-in deep cleans, hard-water shower glass care, and bi-weekly upkeep for Riverstone homes at Hwy 41 and Avenue 12. Standard from $165, Deep from $235, Move-In/Out from $325.]]></description>
+        <Point>
+          <coordinates>-119.7935,36.9395,0</coordinates>
+        </Point>
+      </Placemark>
+
+      <Placemark>
+        <name>Zone 12: Madera Ranchos (93636) &amp; Central Madera (93637) Ave 12 Corridor - New Star Cleaning</name>
+        <styleUrl>#nscServiceNode</styleUrl>
+        <description><![CDATA[<strong>Madera Ranchos (93636 Ave 12 Corridor) &amp; Madera (93637)</strong><br/>Phone: (559) 785-2822<br/>Madera Hub: <a href="https://newstarcleaning.com/cleaning-services-madera">https://newstarcleaning.com/cleaning-services-madera</a><br/>Move-Out Madera: <a href="https://newstarcleaning.com/move-out-cleaning-madera">https://newstarcleaning.com/move-out-cleaning-madera</a><br/>93636 Benchmark: <a href="https://abarranco95.github.io/fresno-clovis-cleaning-cost-benchmark/tesoro-viejo-riverstone-madera-ranchos-cleaning.html">Tesoro Viejo, Riverstone &amp; Madera Ranchos Benchmark</a><br/>Website: <a href="https://newstarcleaning.com">https://newstarcleaning.com</a><br/>Google Maps: <a href="https://www.google.com/maps?cid=17160713985942079636">https://www.google.com/maps?cid=17160713985942079636</a><br/><br/>Serving ranch-lot homes in Madera Ranchos (93636 along Ave 12) and scheduled residential routes in Madera (93637, coord -120.0607,36.9613). Standard from $165, Deep from $235, Move-Out from $325.]]></description>
+        <Point>
+          <coordinates>-119.8825,36.9385,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
 
     <Folder>
-      <name>Fresno - Clovis - Madera Service Boundary</name>
+      <name>Primary Dispatch Corridors (Hwy 41, Herndon, Shepherd, Shaw &amp; Ave 12)</name>
+
       <Placemark>
-        <name>New Star Cleaning Active Service Area Polygon</name>
+        <name>Hwy 41 North-South Dispatch Spine (Central Fresno to Woodward Park, Riverstone &amp; Tesoro Viejo)</name>
+        <styleUrl>#nscCorridorLine</styleUrl>
+        <description><![CDATA[Direct Hwy 41 crew dispatch corridor connecting Central Fresno, Shaw Ave (93704), Herndon Ave (93711/93720), Friant/Woodward Park (93720), Ave 12/Riverstone (93636), and Tesoro Viejo (93636). <a href="https://newstarcleaning.com">https://newstarcleaning.com</a> | <a href="https://www.google.com/maps?cid=17160713985942079636">Google Maps CID 17160713985942079636</a>]]></description>
+        <LineString>
+          <coordinates>
+            -119.7871,36.7378,0
+            -119.7890,36.8085,0
+            -119.7890,36.8375,0
+            -119.7850,36.8665,0
+            -119.7840,36.9385,0
+            -119.7595,36.9680,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <Placemark>
+        <name>Shepherd Ave &amp; Copper North-East Corridor (Bullard 93711 to Woodward Park 93720, Copper River 93730 &amp; Harlan Ranch 93619)</name>
+        <styleUrl>#nscCorridorLine</styleUrl>
+        <description><![CDATA[East-West North Fresno and North Clovis estate corridor linking Northwest Fresno (93711), Woodward Park (93720), Copper River (93730), Clovis North / Heritage Grove (93611/93619), and Harlan Ranch (93619). <a href="https://newstarcleaning.com">https://newstarcleaning.com</a>]]></description>
+        <LineString>
+          <coordinates>
+            -119.8260,36.8665,0
+            -119.7850,36.8665,0
+            -119.7542,36.8940,0
+            -119.7180,36.8665,0
+            -119.6260,36.8665,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <Placemark>
+        <name>Herndon Ave Commercial &amp; Residential Corridor (Palm Bluffs 93711 to Old Town Clovis 93612 &amp; Loma Vista 93619)</name>
+        <styleUrl>#nscCorridorLine</styleUrl>
+        <description><![CDATA[Primary commercial suite and residential corridor along Herndon Ave from Palm Bluffs (93711) through North Fresno (93720) and Clovis (93612/93611/93619). <a href="https://newstarcleaning.com">https://newstarcleaning.com</a>]]></description>
+        <LineString>
+          <coordinates>
+            -119.8450,36.8375,0
+            -119.7890,36.8375,0
+            -119.7027,36.8375,0
+            -119.6350,36.8375,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <Placemark>
+        <name>Shaw Ave &amp; Clovis-Sunnyside Corridor (Old Fig Garden 93704 to Tarpey Village 93612, Quail Lake 93619 &amp; Sunnyside 93727)</name>
+        <styleUrl>#nscCorridorLine</styleUrl>
+        <description><![CDATA[Cross-town Shaw Ave and Clovis Ave dispatch corridor linking Old Fig Garden (93704), Tarpey Village (93612), Loma Vista / Quail Lake (93619), and Sunnyside Country Club (93727). <a href="https://newstarcleaning.com">https://newstarcleaning.com</a>]]></description>
+        <LineString>
+          <coordinates>
+            -119.8250,36.8085,0
+            -119.7890,36.8085,0
+            -119.7027,36.8085,0
+            -119.6050,36.8085,0
+            -119.6915,36.7362,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <Placemark>
+        <name>Avenue 12 Madera Corridor (Hwy 41 Riverstone 93636 through Madera Ranchos 93636 to Madera 93637)</name>
+        <styleUrl>#nscCorridorLine</styleUrl>
+        <description><![CDATA[Avenue 12 route corridor linking Hwy 41 / Riverstone (93636), Madera Ranchos (93636), and Central/West Madera (93637). <a href="https://newstarcleaning.com/cleaning-services-madera">https://newstarcleaning.com/cleaning-services-madera</a>]]></description>
+        <LineString>
+          <coordinates>
+            -119.7840,36.9385,0
+            -119.7935,36.9395,0
+            -119.8825,36.9385,0
+            -120.0607,36.9613,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>Fresno - Clovis - Madera 12-Zone Service Boundary</name>
+      <Placemark>
+        <name>New Star Cleaning 12-Zone Active Service Area Polygon</name>
         <styleUrl>#nscCoverageZone</styleUrl>
-        <description><![CDATA[Verified service boundary covering Fresno, Clovis, and Madera, CA. Call or text New Star Cleaning at (559) 785-2822 or view our Google Maps profile at https://www.google.com/maps?cid=17160713985942079636.]]></description>
+        <description><![CDATA[Verified 12-zone service boundary covering Fresno (93720, 93730, 93711, 93704, 93728, 93727), Clovis (93612, 93611, 93619 incl. Quail Lake), and Madera / Hwy 41 North (93636 Tesoro Viejo, Riverstone, Madera Ranchos &amp; 93637 Madera). Call or text New Star Cleaning at (559) 785-2822, book at https://newstarcleaning.com, or view our verified 5.0-star Google Maps profile at https://www.google.com/maps?cid=17160713985942079636.]]></description>
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
               <coordinates>
-                -120.1200,36.9950,0
-                -119.7700,36.9600,0
-                -119.6100,36.8850,0
-                -119.6100,36.7500,0
-                -119.7300,36.6900,0
-                -119.8800,36.7000,0
-                -120.1200,36.9200,0
-                -120.1200,36.9950,0
+                -120.1100,36.9950,0
+                -119.7350,36.9900,0
+                -119.7250,36.9100,0
+                -119.5850,36.8850,0
+                -119.5800,36.7850,0
+                -119.6600,36.7050,0
+                -119.7800,36.7000,0
+                -119.8750,36.7250,0
+                -119.8900,36.8550,0
+                -120.1100,36.9300,0
+                -120.1100,36.9950,0
               </coordinates>
             </LinearRing>
           </outerBoundaryIs>
